@@ -1,1 +1,1 @@
-# YAZHI-fbx
+# YAZHI-Glb
